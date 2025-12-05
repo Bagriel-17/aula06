@@ -1,0 +1,30 @@
+body{
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+fieldset{
+}
+form{
+    display: flex;
+    gap: 25px;
+}
+button{
+    padding: 10px;
+}
+
+button:hover{
+    cursor: pointer;
+    color: white;
+    font-weight: 500;
+    background-color: #666;
+}
+div{
+    display: flex;
+    gap: 10px;
+}
+input{
+    padding: 10px;
+}
